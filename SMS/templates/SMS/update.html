@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 style="color: blueviolet;">Student list </h2>
+<form method = 'POST'>
+    {% csrf_token %}
+    <label>SL</label>
+    <input type="number" name="SL" placeholder="Enter the SL" value="{{stu.SL}}"><br><br>
+
+    <label>Name</label>
+    <input type="text" name="Name" placeholder="Enter the students name" value="{{stu.Name}}"><br><br>
+
+    <label>Class</label>
+    <input type="text" name="Class" placeholder="Enter the Student Class" value="{{stu.Class}}"><br><br>
+
+    <label>Academic Year</label>
+    <input type="text" name="Academic_Year" placeholder="Enter the students Academic Year" value="{{stu.Academic_Year}}"><br><br>
+
+    <label>Admission ID</label>
+    <input type="text" name="Admission_ID" placeholder="Enter the Students Admission ID" value="{{stu.Admission_ID}}"><br><br>
+
+    <label>Admission Date</label>
+    <input type="date" name="Admission_Date" placeholder="Enter the Students Admission Date" value="{{stu.Admission_Date}}"><br><br>
+
+    <button type="submit">Update Student Details</button>
+</form>
+<style>
+        body{
+            text-align: center;
+           
+        }
+
+    </style>
+
+{% endblock %}

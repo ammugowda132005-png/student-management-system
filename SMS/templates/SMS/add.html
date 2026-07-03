@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 style="color:blueviolet">Add Student</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>SL</label>
+    <input type="number" name="SL"  placeholder="Enter the SL"><br><br>
+
+    <label>Name</label>
+    <input type="text" name="Name"  placeholder="Enter the Students Name"><br><br>
+
+    <label>Class</label>
+    <input type="text" name="Class"  placeholder="Enter the Students Class"><br><br>
+
+    <label>Academic Year</label>
+    <input type="number" name="Academic_Year" placeholder="Enter the Students Academic Year"><br><br>
+
+    <label>Admission ID</label>
+    <input type="text" name="Admission_ID" placeholder="Enter the Students Admission ID"><br><br>
+
+    <label>Admission Date</label>
+    <input type="date" name="Admission_Date"  placeholder="Enter the Students Admission Date"><br><br>
+
+    <button type="submit">Add Student</button>
+</form>
+
+{% endblock %}
